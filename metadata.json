@@ -1,0 +1,25 @@
+{
+  "name": "Chatbot Jair",
+  "short_name": "Jair AI",
+  "description": "Chatbot inteligente impulsado por Google Gemini 2.5 Flash con soporte para conversaciones, imágenes, archivos, Markdown y streaming en tiempo real.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "version": "1.0.0",
+  "author": "Jair",
+  "license": "MIT",
+  "keywords": [
+    "gemini",
+    "ai",
+    "chatbot",
+    "react",
+    "vite",
+    "express",
+    "typescript",
+    "streaming",
+    "markdown"
+  ]
+}
